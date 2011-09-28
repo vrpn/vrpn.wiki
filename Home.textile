@@ -1,7 +1,12 @@
 Virtual Reality Peripheral Network - unofficial repo
 A cross-platform set of libraries and applications permitting use of a wide variety of VR-related device.
 
-This repository contains a branch with the upstream releases, as well as branches containing my own personal changes. I generally try to pass my generic changes upstream as soon as I have a reasonably-cohesive group of them, and I merge the upstream releases into my own branches as soon as I am able. <b>The "master" branch is not the latest upstream branch</b> - rather, it contains what I consider <b>my personal most "up-to-date" useful stable VRPN</b>: it's generally the latest upstream with stable statuses of my other branches merged into it. If I eventually get access to the upstream CVS repository, I will change this and put my personal latest in some other branch so that master can mirror upstream HEAD.
+The upstream repository information can be found here: http://vrpn.org - in particular, gitweb is here: https://cvs.cs.unc.edu/git/?p=vrpn.git
+
+<b>The "master" branch is not the latest upstream branch</b> - rather, it contains what I consider <b>my personal most "up-to-date" useful stable VRPN</b>: it's generally the latest upstream with stable statuses of my other branches merged into it.
+
+Now that
+
 Other branch descriptions:
 - cleanup-cmake: exactly what it sounds like: the branch where I work on improvements to the CMake-based build system.
 - debian: A packaging branch for ubuntu jaunty for git-buildpackage and/or debuild: note that it should be used with the "upstream" branch, not the "master" branch. Only good for 07.22 right now, due to lack of attention. (The ubuntu/ branches are simply the ports of this packaging to other distro releases.)
