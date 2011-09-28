@@ -10,4 +10,4 @@ Other branch descriptions:
 - cleanup-cmake: exactly what it sounds like: the branch where I work on improvements to the CMake-based build system.
 - debian: A packaging branch for ubuntu jaunty for git-buildpackage and/or debuild: note that it should be used with the "upstream" branch, not the "master" branch. Only good for 07.22 right now, due to lack of attention. (The ubuntu/ branches are simply the ports of this packaging to other distro releases.)
 
-The URL listed is the official project web site, and is the source of only the "upstream" branch in this repository.
+The URL listed for this repo is my personal web site.
