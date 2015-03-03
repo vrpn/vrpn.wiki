@@ -2,7 +2,7 @@
 
 A cross-platform set of libraries and applications permitting use of a wide variety of VR-related device.
 
-The upstream repository information can be found here: <http://vrpn.org> - in particular, gitweb is here: <https://cvs.cs.unc.edu/git/?p=vrpn.git>
+The upstream repository information can be found here: <http://vrpn.org> - in particular, gitweb is here: <https://git.cs.unc.edu/git/?p=vrpn.git>
 
 *The "master" branch is not the latest upstream branch* - it is what I (Ryan Pavlik) treat as a master branch. As such, there is occasionally drift between it and upstream that gets merged from time to time.
 
