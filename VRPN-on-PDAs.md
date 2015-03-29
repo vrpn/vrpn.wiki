@@ -9,3 +9,21 @@ Philippe Crassous added Android support that uses a JSON interface (which he als
 Evan Suma has an Eclipse project that uses the Android NDK to compile VRPN client files. He reports: You can find the Android make files and the VRPN source code (which I had to hack quite a bit to fix compile errors for the Android platform) in the "jni" subfolder. The compiled binary is in the "libs\armeabi" folder. The files themselves were shared on SugarSync at https://www.sugarsync.com/pf/D6088361_66843887_6757566.
 
 Andrew Montag provided instructions and patches for how to build a client-side library for the Android. These instructions are in java_vrpn/README_Android.txt. His patches have since been pulled into the main source tree.
+
+## Linux-based PDAs
+
+Thorsten Scheuermann wrote the port for Linux-based PDAs. He writes:
+
+If you want to experiment with VRPN on a PDA I would suggest using a Sharp Zaurus 5500, as it comes with Linux installed, and avoids the hassle of getting the iPaq to work under Linux. Developing for either of these PDAs is simple, as it uses a standard gcc cross-compiler and Qt/Embedded (free for non-commercial use) for the GUI. In fact, both the Zaurus and the iPaq can execute the same unmodified executable.
+
+Getting VRPN to work on the PDA only required changes to the Makefile, not the source code itself. One thing to keep in mind is that these PDAs have standard serial ports, so theoretically it should be possible to hook them up to a serial tracker supported by VRPN and use them as a miniature tracker server.
+
+Sharif Razzaque writes: The PDA talks to our network using a compact flash 802.11b card. We have been using the pda to control our VE system and it works very well, except that the batteries only last 60-90 minutes.
+
+Russ says: To compile it, uncomment the line "#HW_OS := pc_linux_arm" in the Makefile and then use gmake to compile it.
+
+## Windows CE-based PDAs
+
+There is a vrpn_embedded folder in the VRPN main folder that contains the workspace file to enable compiling VRPN on Windows CE-based machines (vrpn_embedded.vcw). This file was used to compile the library, but I was not able to get it to link any of the applications, so it is only a partial port at best. Hopefully it will be a start for someone who actually has a PDA running Windows CE to try it on.
+
+The version of the Windows CE development environment I had did not support some of the network features (the TCP Nodelay for instance). Various source files have areas guarded by "#ifdef _WIN32_WCE" lines to enable the code to compile in this environment.
