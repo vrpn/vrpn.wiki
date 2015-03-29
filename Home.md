@@ -1,10 +1,8 @@
-# Virtual Reality Peripheral Network - Semi-official Repo
+# Virtual Reality Peripheral Network - Official Repo
 
-A cross-platform set of libraries and applications permitting use of a wide variety of VR-related device.
+The Virtual-Reality Peripheral Network (VRPN) is a set of classes within a library and a set of servers that are designed to implement a network-transparent interface between application programs and the set of physical devices (tracker, etc.) used in a virtual-reality (VR) system. The idea is to have a PC or other host at each VR station that controls the peripherals (tracker, button device, haptic device, analog inputs, sound, etc). VRPN provides connections between the application and all of the devices using the appropriate class-of-service for each type of device sharing this link. The application remains unaware of the network topology. Note that it is possible to use VRPN with devices that are directly connected to the machine that the application is running on, either using separate control programs or running all as a single program.
 
-The upstream repository information can be found here: <http://vrpn.org> - in particular, gitweb is here: <https://git.cs.unc.edu/git/?p=vrpn.git>
-
-*The "master" branch is not the latest upstream branch* - it is what I (Ryan Pavlik) treat as a master branch. As such, there is occasionally drift between it and upstream that gets merged from time to time.
+VRPN also provides an abstraction layer that makes all devices of the same base class look the same; for example, all tracking devices look like they are of the type vrpn_Tracker. This merely means that all trackers produce the same types of reports. At the same time, it is possible for an application that requires access to specialized features of a certain tracking device (for example, telling a certain type of tracker how often to generate reports), to derive a class that communicates with this type of tracker. If this specialized class were used with a tracker that did not understand how to set its update rate, the specialized commands would be ignored by that tracker. The current system types are Analog, Button, Dial, ForceDevice, Sound, Text, and Tracker. Each of these abstract a set of semantics for a certain type of device. There are one or more servers for each type of device, and a client-side class to read values from the device and control its operation.
 
 Other branch descriptions:
 
