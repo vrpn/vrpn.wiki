@@ -2,7 +2,7 @@ The original version of VRPN (The Virtual Reality Peripheral Network) was placed
 
 To protect all VRPN contributors from liability without restricting the use of VRPN, as of July 22nd, 2010, future versions of VRPN (versions 7.27 and higher) are being released under the Boost Software License 1.0, which is as follows:
 
-Boost Software License 1.0 (BSL1.0)
+**Boost Software License 1.0 (BSL1.0)**
 
 Permission is hereby granted, free of charge, to any person or organization obtaining a copy of the software and accompanying documentation covered by this license (the "Software") to use, reproduce, display, distribute, execute, and transmit the Software, and to prepare derivative works of the Software, and to permit third-parties to whom the Software is furnished to do so, all subject to the following:
 
