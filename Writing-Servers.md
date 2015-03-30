@@ -48,18 +48,10 @@ A simple example server is shown here. This server creates a tracker and button 
     	vrpn_Button	*button;
     
     	//Open a 3Space tracker
-    	if ( (tracker =
-    	     new vrpn_Tracker_Fastrak("Tracker0", connection, "/dev/ttyS1", 19200)) == NULL){
-    	  fprintf(stderr,"Can't create new vrpn_Tracker_Fastrak\n");
-    	  return -1;
-    	}
+    	tracker = new vrpn_Tracker_Fastrak("Tracker0", connection, "/dev/ttyS1", 19200);
     
     	//Open a Python Button box on parallel port 1
-    	if ( (button =
-    	     new vrpn_Button_Python("Button0", connection, 1)) == NULL){
-    	  fprintf(stderr,"Can't create new vrpn_Button_Python\n");
-    	  return -1;
-    	}
+    	button = new vrpn_Button_Python("Button0", connection, 1);
     
     	// Loop forever calling the mainloop()s for all devices and the connection
     	while (true) {
