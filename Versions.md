@@ -15,6 +15,7 @@ There are major and minor version numbers associated with each release of VRPN. 
 *    bug		Small memory leaks and thread code fixes turned up by Valgrind.
 *    bug		Fixing various issues discovered by static code analysis.
 *    ftr		Improvements to DirectX and WindowsSDK finding and loading by Ryan Pavlik
+
 # 7:32:
 *   *ftr		Added YEI 3Space Sensor driver
 *   *ftr		Added Retrolink GameCube driver
