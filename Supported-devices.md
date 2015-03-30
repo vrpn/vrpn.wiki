@@ -1,4 +1,4 @@
-There are drivers for at least the following devices (please let me know when you find more):
+There are drivers for at least the following devices (let us know when you find more):
 
 # Trackers
 
