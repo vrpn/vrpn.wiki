@@ -1,20 +1,20 @@
 There are major and minor version numbers associated with each release of VRPN. A difference in major version number indicates that the network-level interface (the data on the wire) has changed; versions with different major version numbers will not work together. A difference in minor version numbers indicates a change in device semantics, bug fixes, or any new features that don't affect the network-layer interface. Two systems with different minor version numbers should work together; although perhaps one will not implement all the features requested by the other.
 
-7:33:
-  *ftr		Added YEI 3Space Wireless Sensor driver
-   ftr		Added acceleration report to YEI trackers, and fixed axis orientation
-  *bug		Fixed race condition on UDP connection for some Windows machines
-  *ftr		Updated MotionNode tracker from Luke Tokheim
-   bug		Reduced latency on some HID devices by reading all reports, not just one
-   bug		Fixed htond() declaration to work with newest Windows compilerss
-   ftr		Added boolean "OR" to HidAcceptor from Ryan Pavlik
-   bug		Fixed parsing of vrpn.cfg from other locales
-   ftr		New "loopback:" connection that doesn't use the network (currently doesn't log)
-  *ftr		Added OSVRHackerDevKit driver from Kevin Godby
-  *ftr		Modified TCP listening to happen only on the interface to be called so Windows doesn't throw a security dialog on loopback (Kevin Godby)
-   bug		Small memory leaks and thread code fixes turned up by Valgrind.
-   bug		Fixing various issues discovered by static code analysis.
-   ftr		Improvements to DirectX and WindowsSDK finding and loading by Ryan Pavlik
+# 7:33:
+*   *ftr		Added YEI 3Space Wireless Sensor driver
+*    ftr		Added acceleration report to YEI trackers, and fixed axis orientation
+*   *bug		Fixed race condition on UDP connection for some Windows machines
+*   *ftr		Updated MotionNode tracker from Luke Tokheim
+*    bug		Reduced latency on some HID devices by reading all reports, not just one
+*    bug		Fixed htond() declaration to work with newest Windows compilerss
+*    ftr		Added boolean "OR" to HidAcceptor from Ryan Pavlik
+*    bug		Fixed parsing of vrpn.cfg from other locales
+*    ftr		New "loopback:" connection that doesn't use the network (currently doesn't log)
+*   *ftr		Added OSVRHackerDevKit driver from Kevin Godby
+*   *ftr		Modified TCP listening to happen only on the interface to be called so Windows doesn't throw a security dialog on loopback (Kevin Godby)
+*    bug		Small memory leaks and thread code fixes turned up by Valgrind.
+*    bug		Fixing various issues discovered by static code analysis.
+*    ftr		Improvements to DirectX and WindowsSDK finding and loading by Ryan Pavlik
 7:32:
   *ftr		Added YEI 3Space Sensor driver
   *ftr		Added Retrolink GameCube driver
