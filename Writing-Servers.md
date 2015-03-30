@@ -43,8 +43,6 @@ A simple example server is shown here. This server creates a tracker and button 
     
     main (unsigned argc, char *argv[])
     {
-    	int	bail_on_error = 1;
-    
     	vrpn_Connection *connection = vrpn_create_server_connection();
     	vrpn_Tracker	*tracker;
     	vrpn_Button	*button;
@@ -65,8 +63,6 @@ A simple example server is shown here. This server creates a tracker and button 
     
     	// Loop forever calling the mainloop()s for all devices and the connection
     	while (true) {
-    		int	i;
-    
     		// Let all the buttons generate reports
     		button->mainloop();
     
