@@ -15,218 +15,177 @@ There are major and minor version numbers associated with each release of VRPN. 
 *    bug		Small memory leaks and thread code fixes turned up by Valgrind.
 *    bug		Fixing various issues discovered by static code analysis.
 *    ftr		Improvements to DirectX and WindowsSDK finding and loading by Ryan Pavlik
-7:32:
-  *ftr		Added YEI 3Space Sensor driver
-  *ftr		Added Retrolink GameCube driver
-  *ftr		Added CH Products Fighterstick driver from Thomas Lerman
-  *ftr		SpaceMouseWireless driver from Matthieu Ruffat (partially working)
-  ftr		Added limit-switch detection at buttons to IDEA drive
-  ftr		Additional WiiMote support from Ryan Pavlik
-  ftr		Working on making VRPN more thread-safe (work in progress)
-  ftr		Enabled inclusion of  on Windows as an option
-  ftr		Code reformatting by Ryan Pavlik
-  bug		Lots of code cleanup by Ryan Pavlik
-  bug		Handles multiple queued messages from 3DConnexion devices, reducing latency
-  bug		Added fixes from Jan Ciger to Razer Hydra and Flock of Birds
-  bug		Fixing things discovered by static analysis testing
-7:31:
-  bug		Patch from Jan Ciger to build on VS2012.
-  ftr 		3DConnexion SpacePilot support, courtesy of @bilke on GitHub.
-  ftr		Only make JsonNet report tracker changes on demand.
- *ftr 		Razer Hydra support.
-  ftr		Updated Phasespace driver.
-  bug		Fixed crash bug when attempting to overwrite an existing log file.
- *ftr		Joystick devices: Contour ShuttleXpress, Futaba InterLink Elite, Griffin PowerMate, Logitech Extreme 3D Pro, Saitek ST290 Pro, Microsoft SideWinder Precision 2, Microsoft SideWinder, Microsoft Xbox S (raw controller on all O/S), Microsoft Xbox 360 (raw controller on all O/S), Afterglow Ax1 For Xbox 360 (raw controller on all O/S), 3DConnexion Spacemouse Pro.
-  bug		Fixed vrpn_Poser's relative motion command.
- *ftr		"One-Euro" tracker filter, a cheap and easy filter for pos/orient.
-  ftr		WinTracker III driver.
-  ftr		Button devices now have an opening message telling how many buttons they have.
-  ftr		Liberty HS tracker
-  ftr		Haydon-Kerk IDEA linear position control units
-  ftr		Biosciences Tools thermal control unit
-7:30:
-  bug		Got the PHANToM server compiling on SGI Irix 6.5 with GHOST 3.1.
-  bug		Modified the LUDL stage control interface in USB to not hang.
-  ftr		Switched from Visual Studio 2005 to Visual Studio 2008 project files.
- *ftr		Added serial-port GPS driver from Alex Hill in Blair MacIntyre's group
- 			at Georgia Tech.
- *ftr		Added Viewpoint eye tracker submitted by David Borland.
- *ftr		Added Qt-based GUI server for VRPN submitted by David Borland.
- *ftr		zSight tracker driver submitted by David Borland.
-  bug		Fixes to the IsoTrack driver submitted by Charles Owen from MSU.
-  bug		Semaphores and multi-threading fixed on OSX.
-  bug		Semaphores and multi-threading fixed on OSX.
-  bug		Cleaned up the UDP request code so it ignores malformed packets and
-  			prints out an error message telling where they are coming from.
-  ftr		Adds support for National Instruments NidaqMX library.
-  ftr		Added interface to USB devices through LibUSB (LUDL XY stage).
-  bug		Improved HID device support (updates by Ryan Pavlik).
- *ftr		Razer Hydra game controller driver added by Ryan Pavlik.
-  ftr		New cleaner classes to handle buffer/unbuffer from Ryan Pavlik.
- *bug		Created default Windows install directory that works on all versions.
-7:29:
- *ftr		Switched from architecture-specific HID device code to using HIDAPI
- 			for all architectures.  Pulled this project in as a submodule within
-			VRPN so that it does not have to be found separately.
- *ftr		Added Qt-GUI-based server that you can configure using an XML file
- 			to provide input to a VRPN application (David Borland).
- *ftr		Novint Falcon support added (Alex Kohlmeyer).
- *ftr		Android application that runs a VRPN server provided by UNC Comp 523
- 			class members Eric Boren, Duncan Lewis, Ted Driggs, and Kristen Janick.
- *ftr		Android support through a JSON interface added by Philippe Crassous.
- *ftr		Support Gametrak 2 device and PNI SpacePoint 3DOF under HID framework
- 			(Jan Ciger).
-  ftr		Lots of CMake improvements added by Ryan Pavlik.
-  ftr		Added support for wireless-type 5DT gloves and USB gloves (Ryan Pavlik).
-  ftr		Pulled quatlib into VRPN proper, rather than having it sit to the side.
-  ftr		Java bindings built and installed through CMake (Ryan Pavlik)
-  ftr		Added support for non-HID USB devices through LIBUSB.
-  ftr		WiiMote Open/reconnect is threaded and now includes additional buttons
-  			from the device (Johannes Zarl).
-  ftr		Add support for 3DOF marker in DTtrack driver (Sebastian Zeller).
-  bug		Fixed Python wrappers by adding correct preprocessor definitions to
-  			SWIG in the CMakeLists file (Juan Sebastian Casallas).
-  bug		Lots of code cleanup and architecture generalization by Ryan Pavlik.
-  bug		Fixed problem with some HID devices (like XKeys) not 
-			opening on Windows through HIDAPI by pointing at a patched version of 
-			HIDAPI in the submodules link.
-  bug		Rewrote XKeys code to work when the packets are fragmented to the maximum
-  			USB packet size, which happens under HIDAPI on Linux.
-  bug		Guarded some definitions so that VRPN compiles under MinGW (turn off
-  			Phantom and DirectShow in CMake configuration).
-  bug		Adjusted code to get rid of a number of compiler warnings on the mac.
-  bug		Fixed parser for DreamCheeky that was reading past then end of the buffer.
-7:28:
-  bug		Better way to scale PhaseSpace output (Luv Kohli).
-  bug		Fixed bug in CMake that made it not find vrpn.cfg.
-7:27:
-  bug		Modified PhaseSpace to report in meters, rather than MM (Luv Kohli).
-  bug		Added fix suggested by William Sherman to make Flock syncs work better.
- *ftr		Added patches from Jean Simard that enable building Phantom on Linux
- 			and using multiple Phantoms in the same server.
-  ftr		Added patch from Johannes Zarl to enable options for the WiiMote.
- *ftr		Merged Novint Falcon driver from Axel Kohlmeyer.
-  bug		Fix by Charles Owen to enable two sensors and fix boresight on Isotrack.
-  ftr		Lots of CMake improvements by Ryan Pavlik.
-  bug		Patch from Kurt Achatz for the DTrack tracker driver.
-  ftr		Updates to Hillcrest Labs Freespace drivers from Matt Liberty.
-  ftr		Phantom on Linux patches from Ryan Pavlik.
-  ftr		Patch from Antoine Vanel to make Phantom server compile better.
- *ftr		License terms changed to protect all contributors.
-  ftr		Added Wii head tracker from Ryan Pavlik
- *ftr		Moved Quatlib inside VRPN library, so it all comes as one repository.
-  ftr		Intersense code compiles against the latest version of library (Andrew Roth).
-  ftr		vrpn_FunctionGenerator from David Marshburn expands vrpn_Analog_Output.
-  bug		Fix for Python build on 64-bit from Ryan Pavlik.
-  bug		Fix for vrpn_Analog Python bindings from Jeffrey Esquivel Sibaja.
-  ftr		Force field effects mixed in gradually by Axel Kohlmeyer.
-  bug		Added '-fPIC' option from Sheldon Andrews for 64-bit builds.
-  ftr		Added support for Dream Cheeky drum kit (USB device with buttons).
-7:26:
-  bug		Fixes by Ryan Pavlik to make things compile with or without CMake,
-  			including instructions in the various configuration files.  Also
-			includes vrpn_Configure.h in the developer installation.
-7:25:
-  bug		Fixes by Ryan Pavlik to make things compile under multiple MacOSX Versions.
- *ftr		Ryan Pavlik redid the CMake files to be more general and use modern
- 			Cmake usage.
-  bug		Removed explicit link pragma with vrpn.lib because it breaks CMake.
-7:23:
-  bug		sound_client.c now compiles again (inadverent cutting of lines).
-  bug		Fixing lots of warnings turned up by new compilers and CMake projects.
- *ftr		First release of CMake files for VRPN and quatlib.  It compiles most of
- 			the VRPN projects.  Tested on Windows, Linux, and Mac.  The CMake files
-			came from Simon Julier and Hans Labermont.
-  bug		Patch from Bruno Raffin from imag.fr to make HumanInterface compile
-  			cleanly on Mac.
-  ftr		Patch from Ian Curington to make 3DConnexions work with >8 buttons.
- *ftr		Server for HillCrest Labs' Freespace devices sent by Phil Black.
-7:22:
- *ftr		Patch from Hans Lambermont to make HID interface and 3DConnexion work
- 			on MacOSX.
-7:21:
- *bug		Fixed a bug where tracker callbacks would cause crashes when there were
- 			more than a couple of tracker sensors.
-  bug		Bug fixes from Joseph Newman and and Hans Lambermont and Simon Julier
-  			for 3DConnexion on Mac OSX and Linux.
-7:20:
-  bug		Fixed a bug where multiple devices reading from the same file would
-			not all get the callbacks for all of their messages.  The file itself
-			was fine.  The bug was introduced in 7.16.
-7:19:
-  ftr		Implemented 16-to-8-bit transcoding in vrpn_Imager.
-  bug		Included patch from Ian Curington to 3DConnexion devices that gets
-  			around a bug in the GCC 2.3 compiler.
-  ftr		Added Ian Curington's support for Spaceball 5000.
- *ftr		Added Chris VanderKnyff's Xbox 360 game controller interface.
- *ftr		Added code to support the Nintendo WiiMote.
-  bug		Fix from Roger Hoang for the IS900 Fastrak driver.
-  ftr		Added Hans Lambermont's patch to light up 3DConnexion when opened on Linux.
-7:18:
- *bug		Fixed a bug where log files on 64-bit machines could not be read on
- 			32-bit machines and vice-versa.
-  bug		Fixed the unsigned 16-bit decode routines in vprn_Imager (read out of 
-  			bounds).
-  bug		Fixed the vrpn_server parser to properly handle the "-lo" argument.
-7:17:
-  bug		Fixed orientation error when using clutch on vrpn_Tracker_AnalogFly.
-  bug		Fixed parsing problem in vrpn_Tracker_AnalogFly for NULL axes.
-7:16:
- *ftr		Note that changes made in this release require switching from the use
- 			of vrpn_Connection constructors to calling vrpn_create_server_connection().
-			This will break existing server code.  This is part of switching to
-			non-IP-based connection strategies such as MPI.
-  ftr		Aron Helser at 3rdTech added changes to make the SensAble Phantom code
-  			compile using the newest version of the HD API under Visual Studio 2005.
-  ftr		vrpn_print_devices now prints text messages as well as other messages
-  			from devices.  It also avoids either preloading or accumulating when
-			reading from a stored file (to avoid running out of memory for huge
-			input files generated from video).
- *ftr		Adding vrpn_Tracker_NDI_Polaris driver submitted by Sharif Razzaque
- 			from InnerOptic.
-  bug		Added patch from Jan Ciger that made the parsing of vrpn_AnalogFly
-  			parameters more general (and also fixed a bug in the rotation axes).
-  ftr		Added patch from Mike Weiblen to add SpaceExplorer to 3DConnexion.
-  ftr		Added updates from Lawrence K. at PhaseSpace to PhaseSpace driver.
-  bug		Added another error check to JoyWin32 submitted by M. Casas Sanchez
-  			at Space Application Services in Belgium.
-  bug		Fixed a bug reported by Patric Schmitz where 3DConnexion reports were
-  			getting lost.
-  ftr		Initial work on Message-Passing Interface (MPI) communication layer
-  			for VRPN.  Not yet completely implemented.
-  bug		Modified to make TCP-only connections reconnect after a connection
-  			drops (and retry if the initial connection is not made).
-7:15:
-  ftr		TestImager client now neither pre-loads nor accumulates if it is used
-  			to read from a log file.
-  bug		Patch from Jan Ciger to fix RESET and CLUTCH buttons on anaoogfly.
-  			The config file parser was setting them to the same thing.
-  BUG		Finally tracked down and squashed the bug that kept UDP packets
-  			from working with some computers that had multiple network connections.
-  ftr		Patch from Michael Adrian to work with more Liberty tracker versions.
-  bug		Patch from Patrick Hartling to make things compile with new mac compiler.
-  bug		Patch from Patrick Hartling to make 3DConnexion compile on the mac.
-  ftr		Added vendor-supplied code for MotionNode tracker.  This code only
-  			compiles under Visual Studio 2005 (not VS 6.0).
-  ftr		Moved the DirectX paths from vrpn_Configure.h and described how to put
-  			them into the Visual Studio environmnent itself once for all projects.
-  ftr		Added patch from Eric Griffith to include control of a Liberty stylus.
-  bug		Included definitions needed to compile with the InterSense library.
-7:14:
-  ftr		Added code from Jan Cigar that handles the 3DConnexion under Linux
-  			using the event interface.  I modified it quite a bit to try and
-			shoehorn it into the existing interface, so it may be broken.
-  ftr		Added fix from Paulo G. de Barros to enable more than 2 joysticks.
-  bug		Added fix from Jo Skjermo to run with Flocks that do not have
-  			the extended-range transmitters; space was being scaled wrong.
-  bug		Inserted David Marshburn's changes renaming Auxilliary to Auxiliary
-  ftr		Added a CLUTCH button to AnalogFly that lets motion happen only
-  			when a button is pressed, and behavior like clutching with a mouse.
-  ftr		Reorganized a number of the Mouse classes and consolidated them
-  			into vrpn_Mouse.  This changed the scaling for the Windows version
-			of the mouse code; it now reports in fraction of screen size rather
-			than pixels.  Also pulled vrpn_Keyboard out into a separate file.
-  bug		Removed vrpn_Keyboard_Mouse (refactored as described above).
+# 7:32:
+*   *ftr		Added YEI 3Space Sensor driver
+*   *ftr		Added Retrolink GameCube driver
+*   *ftr		Added CH Products Fighterstick driver from Thomas Lerman
+*   *ftr		SpaceMouseWireless driver from Matthieu Ruffat (partially working)
+*   ftr		Added limit-switch detection at buttons to IDEA drive
+*   ftr		Additional WiiMote support from Ryan Pavlik
+*   ftr		Working on making VRPN more thread-safe (work in progress)
+*   ftr		Enabled inclusion of  on Windows as an option
+*   ftr		Code reformatting by Ryan Pavlik
+*   bug		Lots of code cleanup by Ryan Pavlik
+*   bug		Handles multiple queued messages from 3DConnexion devices, reducing latency
+*   bug		Added fixes from Jan Ciger to Razer Hydra and Flock of Birds
+*   bug		Fixing things discovered by static analysis testing
+# 7:31:
+*   bug		Patch from Jan Ciger to build on VS2012.
+*   ftr 		3DConnexion SpacePilot support, courtesy of @bilke on GitHub.
+*   ftr		Only make JsonNet report tracker changes on demand.
+*  *ftr 		Razer Hydra support.
+*   ftr		Updated Phasespace driver.
+*   bug		Fixed crash bug when attempting to overwrite an existing log file.
+*  *ftr		Joystick devices: Contour ShuttleXpress, Futaba InterLink Elite, Griffin PowerMate, Logitech Extreme 3D Pro, Saitek ST290 Pro, Microsoft SideWinder Precision 2, Microsoft SideWinder, Microsoft Xbox S (raw controller on all O/S), Microsoft Xbox 360 (raw controller on all O/S), Afterglow Ax1 For Xbox 360 (raw controller on all O/S), 3DConnexion Spacemouse Pro.
+*   bug		Fixed vrpn_Poser's relative motion command.
+*  *ftr		"One-Euro" tracker filter, a cheap and easy filter for pos/orient.
+*   ftr		WinTracker III driver.
+*   ftr		Button devices now have an opening message telling how many buttons they have.
+*   ftr		Liberty HS tracker
+*   ftr		Haydon-Kerk IDEA linear position control units
+*   ftr		Biosciences Tools thermal control unit
+# 7:30:
+*   bug		Got the PHANToM server compiling on SGI Irix 6.5 with GHOST 3.1.
+*   bug		Modified the LUDL stage control interface in USB to not hang.
+*   ftr		Switched from Visual Studio 2005 to Visual Studio 2008 project files.
+*  *ftr		Added serial-port GPS driver from Alex Hill in Blair MacIntyre's group at Georgia Tech.
+*  *ftr		Added Viewpoint eye tracker submitted by David Borland.
+*  *ftr		Added Qt-based GUI server for VRPN submitted by David Borland.
+*  *ftr		zSight tracker driver submitted by David Borland.
+*   bug		Fixes to the IsoTrack driver submitted by Charles Owen from MSU.
+*   bug		Semaphores and multi-threading fixed on OSX.
+*   bug		Semaphores and multi-threading fixed on OSX.
+*   bug		Cleaned up the UDP request code so it ignores malformed packets and prints out an error message telling where they are coming from.
+*   ftr		Adds support for National Instruments NidaqMX library.
+*   ftr		Added interface to USB devices through LibUSB (LUDL XY stage).
+*   bug		Improved HID device support (updates by Ryan Pavlik).
+*  *ftr		Razer Hydra game controller driver added by Ryan Pavlik.
+*   ftr		New cleaner classes to handle buffer/unbuffer from Ryan Pavlik.
+*  *bug		Created default Windows install directory that works on all versions.
+# 7:29:
+*  *ftr		Switched from architecture-specific HID device code to using HIDAPI for all architectures.  Pulled this project in as a submodule within VRPN so that it does not have to be found separately.
+*  *ftr		Added Qt-GUI-based server that you can configure using an XML file to provide input to a VRPN application (David Borland).
+*  *ftr		Novint Falcon support added (Alex Kohlmeyer).
+*  *ftr		Android application that runs a VRPN server provided by UNC Comp 523 class members Eric Boren, Duncan Lewis, Ted Driggs, and Kristen Janick.
+*  *ftr		Android support through a JSON interface added by Philippe Crassous.
+*  *ftr		Support Gametrak 2 device and PNI SpacePoint 3DOF under HID framework (Jan Ciger).
+*   ftr		Lots of CMake improvements added by Ryan Pavlik.
+*   ftr		Added support for wireless-type 5DT gloves and USB gloves (Ryan Pavlik).
+*   ftr		Pulled quatlib into VRPN proper, rather than having it sit to the side.
+*   ftr		Java bindings built and installed through CMake (Ryan Pavlik)
+*   ftr		Added support for non-HID USB devices through LIBUSB.
+*   ftr		WiiMote Open/reconnect is threaded and now includes additional buttons from the device (Johannes Zarl).
+*   ftr		Add support for 3DOF marker in DTtrack driver (Sebastian Zeller).
+*   bug		Fixed Python wrappers by adding correct preprocessor definitions to SWIG in the CMakeLists file (Juan Sebastian Casallas).
+*   bug		Lots of code cleanup and architecture generalization by Ryan Pavlik.
+*   bug		Fixed problem with some HID devices (like XKeys) not opening on Windows through HIDAPI by pointing at a patched version of HIDAPI in the submodules link.
+*   bug		Rewrote XKeys code to work when the packets are fragmented to the maximum USB packet size, which happens under HIDAPI on Linux.
+*   bug		Guarded some definitions so that VRPN compiles under MinGW (turn off Phantom and DirectShow in CMake configuration).
+*   bug		Adjusted code to get rid of a number of compiler warnings on the mac.
+*   bug		Fixed parser for DreamCheeky that was reading past then end of the buffer.
+# 7:28:
+*   bug		Better way to scale PhaseSpace output (Luv Kohli).
+*   bug		Fixed bug in CMake that made it not find vrpn.cfg.
+#7:27:
+*   bug		Modified PhaseSpace to report in meters, rather than MM (Luv Kohli).
+*   bug		Added fix suggested by William Sherman to make Flock syncs work better.
+*  *ftr		Added patches from Jean Simard that enable building Phantom on Linux and using multiple Phantoms in the same server.
+*   ftr		Added patch from Johannes Zarl to enable options for the WiiMote.
+*  *ftr		Merged Novint Falcon driver from Axel Kohlmeyer.
+*   bug		Fix by Charles Owen to enable two sensors and fix boresight on Isotrack.
+*   ftr		Lots of CMake improvements by Ryan Pavlik.
+*   bug		Patch from Kurt Achatz for the DTrack tracker driver.
+*   ftr		Updates to Hillcrest Labs Freespace drivers from Matt Liberty.
+*   ftr		Phantom on Linux patches from Ryan Pavlik.
+*   ftr		Patch from Antoine Vanel to make Phantom server compile better.
+*  *ftr		License terms changed to protect all contributors.
+*   ftr		Added Wii head tracker from Ryan Pavlik
+*  *ftr		Moved Quatlib inside VRPN library, so it all comes as one repository.
+*   ftr		Intersense code compiles against the latest version of library (Andrew Roth).
+*   ftr		vrpn_FunctionGenerator from David Marshburn expands vrpn_Analog_Output.
+*   bug		Fix for Python build on 64-bit from Ryan Pavlik.
+*   bug		Fix for vrpn_Analog Python bindings from Jeffrey Esquivel Sibaja.
+*   ftr		Force field effects mixed in gradually by Axel Kohlmeyer.
+*   bug		Added '-fPIC' option from Sheldon Andrews for 64-bit builds.
+*   ftr		Added support for Dream Cheeky drum kit (USB device with buttons).
+# 7:26:
+*   bug		Fixes by Ryan Pavlik to make things compile with or without CMake, including instructions in the various configuration files.  Also includes vrpn_Configure.h in the developer installation.
+# 7:25:
+*   bug		Fixes by Ryan Pavlik to make things compile under multiple MacOSX Versions.
+*  *ftr		Ryan Pavlik redid the CMake files to be more general and use modern Cmake usage.
+*   bug		Removed explicit link pragma with vrpn.lib because it breaks CMake.
+# 7:23:
+*   bug		sound_client.c now compiles again (inadverent cutting of lines).
+*   bug		Fixing lots of warnings turned up by new compilers and CMake projects.
+*  *ftr		First release of CMake files for VRPN and quatlib.  It compiles most of the VRPN projects.  Tested on Windows, Linux, and Mac.  The CMake files came from Simon Julier and Hans Labermont.
+*   bug		Patch from Bruno Raffin from imag.fr to make HumanInterface compile cleanly on Mac.
+*   ftr		Patch from Ian Curington to make 3DConnexions work with >8 buttons.
+*  *ftr		Server for HillCrest Labs' Freespace devices sent by Phil Black.
+# 7:22:
+* *ftr		Patch from Hans Lambermont to make HID interface and 3DConnexion work on MacOSX.
+# 7:21:
+*  *bug		Fixed a bug where tracker callbacks would cause crashes when there were more than a couple of tracker sensors.
+*   bug		Bug fixes from Joseph Newman and and Hans Lambermont and Simon Julier for 3DConnexion on Mac OSX and Linux.
+# 7:20:
+*  bug		Fixed a bug where multiple devices reading from the same file would not all get the callbacks for all of their messages.  The file itself was fine.  The bug was introduced in 7.16.
+# 7:19:
+*   ftr		Implemented 16-to-8-bit transcoding in vrpn_Imager.
+*   bug		Included patch from Ian Curington to 3DConnexion devices that gets around a bug in the GCC 2.3 compiler.
+*   ftr		Added Ian Curington's support for Spaceball 5000.
+*  *ftr		Added Chris VanderKnyff's Xbox 360 game controller interface.
+*  *ftr		Added code to support the Nintendo WiiMote.
+*   bug		Fix from Roger Hoang for the IS900 Fastrak driver.
+*   ftr		Added Hans Lambermont's patch to light up 3DConnexion when opened on Linux.
+# 7:18:
+*  *bug		Fixed a bug where log files on 64-bit machines could not be read on 32-bit machines and vice-versa.
+*   bug		Fixed the unsigned 16-bit decode routines in vprn_Imager (read out of  bounds).
+*   bug		Fixed the vrpn_server parser to properly handle the "-lo" argument.
+# 7:17:
+*   bug		Fixed orientation error when using clutch on vrpn_Tracker_AnalogFly.
+*   bug		Fixed parsing problem in vrpn_Tracker_AnalogFly for NULL axes.
+# 7:16:
+*  *ftr		Note that changes made in this release require switching from the use of vrpn_Connection constructors to calling vrpn_create_server_connection(). This will break existing server code.  This is part of switching to non-IP-based connection strategies such as MPI.
+*   ftr		Aron Helser at 3rdTech added changes to make the SensAble Phantom code compile using the newest version of the HD API under Visual Studio 2005.
+*   ftr		vrpn_print_devices now prints text messages as well as other messages from devices.  It also avoids either preloading or accumulating when reading from a stored file (to avoid running out of memory for huge input files generated from video).
+*  *ftr		Adding vrpn_Tracker_NDI_Polaris driver submitted by Sharif Razzaque from InnerOptic.
+*   bug		Added patch from Jan Ciger that made the parsing of vrpn_AnalogFly parameters more general (and also fixed a bug in the rotation axes).
+*   ftr		Added patch from Mike Weiblen to add SpaceExplorer to 3DConnexion.
+*   ftr		Added updates from Lawrence K. at PhaseSpace to PhaseSpace driver.
+*   bug		Added another error check to JoyWin32 submitted by M. Casas Sanchez at Space Application Services in Belgium.
+*   bug		Fixed a bug reported by Patric Schmitz where 3DConnexion reports were getting lost.
+*   ftr		Initial work on Message-Passing Interface (MPI) communication layer for VRPN.  Not yet completely implemented.
+*   bug		Modified to make TCP-only connections reconnect after a connection drops (and retry if the initial connection is not made).
+# 7:15:
+*   ftr		TestImager client now neither pre-loads nor accumulates if it is used
+*   			to read from a log file.
+*   bug		Patch from Jan Ciger to fix RESET and CLUTCH buttons on anaoogfly.
+*   			The config file parser was setting them to the same thing.
+*   BUG		Finally tracked down and squashed the bug that kept UDP packets
+*   			from working with some computers that had multiple network connections.
+*   ftr		Patch from Michael Adrian to work with more Liberty tracker versions.
+*   bug		Patch from Patrick Hartling to make things compile with new mac compiler.
+*   bug		Patch from Patrick Hartling to make 3DConnexion compile on the mac.
+*   ftr		Added vendor-supplied code for MotionNode tracker.  This code only
+*   			compiles under Visual Studio 2005 (not VS 6.0).
+*   ftr		Moved the DirectX paths from vrpn_Configure.h and described how to put
+*   			them into the Visual Studio environmnent itself once for all projects.
+*   ftr		Added patch from Eric Griffith to include control of a Liberty stylus.
+*   bug		Included definitions needed to compile with the InterSense library.
+# 7:14:
+*   ftr		Added code from Jan Cigar that handles the 3DConnexion under Linux
+*   			using the event interface.  I modified it quite a bit to try and
+* 			shoehorn it into the existing interface, so it may be broken.
+*   ftr		Added fix from Paulo G. de Barros to enable more than 2 joysticks.
+*   bug		Added fix from Jo Skjermo to run with Flocks that do not have
+*   			the extended-range transmitters; space was being scaled wrong.
+*   bug		Inserted David Marshburn's changes renaming Auxilliary to Auxiliary
+*   ftr		Added a CLUTCH button to AnalogFly that lets motion happen only
+*   			when a button is pressed, and behavior like clutching with a mouse.
+*   ftr		Reorganized a number of the Mouse classes and consolidated them
+*   			into vrpn_Mouse.  This changed the scaling for the Windows version
+* 			of the mouse code; it now reports in fraction of screen size rather
+* 			than pixels.  Also pulled vrpn_Keyboard out into a separate file.
+*   bug		Removed vrpn_Keyboard_Mouse (refactored as described above).
 7:13:
   bug		Removed -lgpm from the Linux makefiles.  Some distros don't have this.
   			The vrpn_Configure.h file tells how to make this link if it is
