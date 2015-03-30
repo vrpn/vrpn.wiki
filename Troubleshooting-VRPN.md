@@ -125,17 +125,17 @@ In some cases (such as a vrpn_Imager), it is not practical to ensure that all pr
 
 If a client program does not call mainloop() on any connections it makes (either directly or through created Remote objects), then the TCP buffers between that client and the server will eventually become completely full and the code will block. Since VRPN is not threaded, this blocks the whole server until the offending client disconnects. An example of a problem client is shown here:
 
-#include <vrpn_Tracker.h>
+> #include <vrpn_Tracker.h>
 
-void main(void)
-{
-    char  tkr[] = "Tracker0@localhost";
+> void main(void)
+> {
+>     char  tkr[] = "Tracker0@localhost";
 
-    vrpn_Tracker_Remote *t = new vrpn_Tracker_Remote(tkr);
-    printf("Blocking tracker %s\n", tkr);
+>     vrpn_Tracker_Remote *t = new vrpn_Tracker_Remote(tkr);
+>     printf("Blocking tracker %s\n", tkr);
 
-    while(true); // endless spinning without mainloop() blocks the server
-}
+>     while(true); // endless spinning without mainloop() blocks the server
+> }
 
 ## The tracker reports always lag way behind (about one frame time).
 
