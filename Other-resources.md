@@ -1,4 +1,4 @@
-A paper describing VRPN was presented at the VRST 2001 conference. A reprint of the paper can be found here. A copy of the Powerpoint presentation can be found here. A Powerpoint presentation on the vrpn_Imager can be found here.
+A paper describing VRPN was presented at the VRST 2001 conference. A reprint of the paper can be found [here](http://dl.acm.org/citation.cfm?id=505019). A copy of the Powerpoint presentation can be found [here](http://www.cs.unc.edu/~taylorr/vrpn/taylorr_VRPN_presentation.pdf). A Powerpoint presentation on the vrpn_Imager can be found [here](http://www.cs.unc.edu/~taylorr/vrpn/vrpn_Imager_talk_june_2008.pdf).
 
 Roman Shulakov from the Computational Science section of the Faculty of Science at the University of Amsterdam has developed a VRPN client that acts as a trackd server. This is a VRCO 'trackd' alternative for all versions of CAVELib (through at least 6/7/2001) that enables them to work with all VRPN-supported trackers. See his page at http://staff.science.uva.nl/~rshulako/projects/mytrackd/ for more information (and for his commentary on VRPN). You're welcome to contact him if you are interested in a copy.
 
