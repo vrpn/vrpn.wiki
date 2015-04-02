@@ -14,7 +14,7 @@ If you are wondering whether a feature you want is coming soon, looking at the G
 
 # Paid VRPN Support
 
-For those wanting more reliable support, email to ryan@sensics.com provides fee-for-services support for VRPN. The intent is to widen the usefulness of VRPN while recovering the costs of supporting projects other than OSVR. This support has taken several forms, including:
+For those wanting more reliable support, email to vrpn@sensics.com provides fee-for-services support for VRPN. The intent is to widen the usefulness of VRPN while recovering the costs of supporting projects other than OSVR. This support has taken several forms, including:
 
 * writing new device drivers for VRPN
 * on-site installation of VRPN
