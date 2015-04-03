@@ -5,7 +5,7 @@ There are drivers for at least the following devices (let us know when you find 
 * 3rdTech HiBall-3000 Wide Area Tracker (formerly the UNC Ceiling tracker).
 * Advanced Realtime Tracking GmbH DTrack tracker, including Flystick2.
 * Analog devices used as a tracker (Magellan, CerealBox with joysticks attached, Radamec SPI, Mouse, ...).
-* Ascension Flock-of-birds (either running through one serial port, or with each sensor connected to its own serial port). This driver (and the other tracker drivers) resets the tracker in case of power cycle, serial disconnect or other flukes. Do not use this driver on a Nest of Birds because it will burn out the transmitter drive circuitry (see email from Kyle Smith).
+* Ascension Flock-of-birds (either running through one serial port, or with each sensor connected to its own serial port). This driver (and the other tracker drivers) resets the tracker in case of power cycle, serial disconnect or other flukes. _Do not use this driver on a Nest of Birds_ because it will burn out the transmitter drive circuitry (see email from Kyle Smith).
 * Button devices used as teleporters or trackers (Global Haptics GeoOrb, ...).
 * Crossbow RGA300 accelerometer using a serial interface.
 * GameTrak devices.
@@ -13,7 +13,7 @@ There are drivers for at least the following devices (let us know when you find 
 * Inertialmouse and Event Mouse from Bauhaus University Weimar.
 * InterSense IS-600 and IS-900 (using augmented Fastrak interface on any architecture).
 * Logitech 3D mouse.
-* Microsoft Kinect (VRPN server available from http://people.ict.usc.edu/~suma/faast).
+* Microsoft Kinect (two different VRPN servers available from https://github.com/vancegroup/KVR and http://people.ict.usc.edu/~suma/faast).
 * MotionNode inertial tracking device.
 * NDI Polaris optical tracking system.
 * Novint Falcon force-feedback device.
@@ -72,4 +72,3 @@ There are drivers for at least the following devices (let us know when you find 
 * Wanda analog/button device.
 * Win32 sound servers, based on the Miles SDK (obsolete), the AuSIM sound hardware, and Microsoft DirectSound.
 * Zaber.com's linear positioning elements.
-
