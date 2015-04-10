@@ -29,8 +29,7 @@ See the vrpn text message page for a description of how to change or turn off th
 
 # vrpn_Tracker_Remote
 
-Type definitions
-================
+## Type definitions
 
 Positions from all trackers in VRPN are reported in meters. Velocities
 are reported in meters/second. Accelerations are reported in
@@ -43,8 +42,7 @@ Orientations from all trackers in VRPN are reported in quaternions (see
 (X=0, Y=1, Z=2, W=3). They are translated into this format from the
 native format for each device.
 
-Selections from the \#include file
-==================================
+## Selections from the \#include file
 
     // User routine to handle a tracker position update.  This is called when
     // the tracker callback is called (when a message from its counterpart
@@ -235,8 +233,7 @@ Selections from the \#include file
                     vrpn_TRACKERWORKSPACECHANGEHANDLER handler);
     };
 
-Using a vrpn\_Tracker\_Remote object
-====================================
+## Using a vrpn\_Tracker\_Remote object
 
 A vrpn\_Tracker\_Remote object is used by passing the name of the
 tracker you want to connect to as a parameter to the constructor,
@@ -266,8 +263,7 @@ the tracker to send reports for all sensors. To access local values call
 the get\_local\_t2r() or get\_local\_u2s() functions passing them the
 addresses to which you want the values written.
 
-vrpn\_Tracker.cfg file:
------------------------
+## vrpn\_Tracker.cfg file:
 
 The vrpn\_Tracker.cfg file may also contain the extents of the tracker
 workspace. This may be retrieved by registering the appropriate callback
@@ -313,8 +309,7 @@ coordinate system). This is kind of a confusing application because the
 user's head is not actually fixed in a room but the origin (viewpoint)
 used in the graphics may be fixed as long as the screen doesn't move.
 
-Simple Example Program
-----------------------
+## Simple Example Program
 
 Here is a simple example program that just prints the new position of
 each sensor as the reports arrive:
@@ -408,8 +403,7 @@ each sensor as the reports arrive:
             }
     }   //main
 
-Callback functions
-------------------
+## Callback functions
 
 The vrpn\_Tracker\_Remote class provides information on changes in the
 tracker sensors' position and orientation by calling a user callback
@@ -436,8 +430,7 @@ never return from the mainloop() call to the tracker. This is because
 there is a new report from the tracker after each call to the handler
 for the message.
 
-Using a tracker when the application's main loop is slow
---------------------------------------------------------
+## Using a tracker when the application's main loop is slow
 
 Trackers use unreliable (UDP as of 2/24/98) transmission for their
 updates. They report these updates at some frequency, perhaps 60-100
@@ -500,8 +493,7 @@ given here:
 
     } /* main */
 
-A note on quaternions:
-----------------------
+## A note on quaternions:
 
 The quaternion angle representation stores the orientation as a
 four-vector, where the first three values specify the axis around which
