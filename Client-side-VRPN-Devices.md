@@ -2097,4 +2097,4 @@ non-trivial.
 
 # vrpn_Imager
 
-There is a presentation on the vrpn_Imager class, and the vrpn_Imager_Poser class, available at https://github.com/vrpn/vrpn.github.io/blob/source/source/assets/vrpn_Imager_talk_june_2008.ppt
+There is a presentation on the vrpn_Imager class, and the vrpn_Imager_Poser class, available at <http://vrpn.github.io/assets/vrpn_Imager_talk_june_2008.ppt>
