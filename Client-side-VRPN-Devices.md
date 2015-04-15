@@ -2094,3 +2094,7 @@ this is non-trivial.
 This function is not supported. The idea is to change the material of an
 object once a polygon has been loaded. The implementation of this is
 non-trivial.
+
+# vrpn_Imager
+
+There is a presentation on the vrpn_Imager class, and the vrpn_Imager_Poser class, available at https://github.com/vrpn/vrpn.github.io/blob/source/source/assets/vrpn_Imager_talk_june_2008.ppt
