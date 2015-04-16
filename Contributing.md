@@ -1,0 +1,1 @@
+We have a [VRPN waffle.io board](https://waffle.io/vrpn/vrpn) that aggregates all issues from this repo and related repos, and presents them on a Kanban-style board of lists. Might be helpful if you're looking for a way to contribute.
