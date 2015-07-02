@@ -14,9 +14,9 @@ VRPN also provides an abstraction layer that makes all devices of the same base 
 
 A paper describing VRPN was presented at the VRST 2001 conference. A reprint of the paper can be found [here](http://dl.acm.org/citation.cfm?id=505019). A copy of the Powerpoint presentation can be found [here](http://www.cs.unc.edu/~taylorr/vrpn/taylorr_VRPN_presentation.pdf). A Powerpoint presentation on the vrpn_Imager can be found [here](http://www.cs.unc.edu/~taylorr/vrpn/vrpn_Imager_talk_june_2008.pdf).
 
-VRPN has been tested on PC/Win32, PC/Cygwin, PC/Linux, and Mac/OSX (32- and 64-bits on all). It worked at one time but is not actively maintained on SGI/Irix, HP700/Hpux, Sparc/Solaris, Ipaq/Linux, and Zaurus/Linux (see the [VRPN PDA page](https://github.com/vrpn/vrpn/wiki/VRPN-on-PDAs) for info on running on Linux/WinCE handhelds). Daniel Wilches Maradey has an [online tutorial](http://wwwest.uniandes.edu.co/~d.wilches52/vrpn-and-iphone/index-EN.html) for compiling the VRPN client side on the iPhone.
+VRPN has been tested on PC/Win32, PC/Cygwin, PC/Linux, and Mac/OSX (32- and 64-bits on all), as well as on ARM Linux systems and Android. It worked at one time but is not actively maintained on SGI/Irix, HP700/Hpux, Sparc/Solaris, Ipaq/Linux, and Zaurus/Linux (see the [VRPN PDA page](https://github.com/vrpn/vrpn/wiki/VRPN-on-PDAs) for info on running on Linux/WinCE handhelds). Daniel Wilches Maradey has an [online tutorial](http://wwwest.uniandes.edu.co/~d.wilches52/vrpn-and-iphone/index-EN.html) for compiling the VRPN client side on the iPhone.
 
-There are [.NET bindings for VRPN](http://wwwx.cs.unc.edu/~chrisv/vrpnnet) developed by Chris VanderKnyff.
+There are [.NET bindings for VRPN](https://github.com/vrpn/VrpnNet) originally [developed by Chris VanderKnyff](http://wwwx.cs.unc.edu/~chrisv/vrpnnet).
 
 Other branch descriptions:
 
