@@ -20,7 +20,7 @@ There are drivers for at least the following devices (let us know when you find 
 * [Novint](http://home.novint.com/) force-feedback device.
 * [OptiTrack Motive](http://www.naturalpoint.com/optitrack/products/motive/body/indepth.html) (was NaturalPoint OptiTrack Tracking Tools) (VRPN server is built into vendor server).
 * [Origin Systems](http://orin.com/3dtrack/dyst.htm) DynaSight tracker (with passive reflector). This driver also supports the older tracker in the SeeReal D4D stereo Display.
-* OSVR Hacker Developer Kit
+* [OSVR Hacker Developer Kit](http://osvr.github.io/whitepapers/vrpn_in_osvr/)
 * Other InterSense trackers (using InterSense native library, even USB-based ones); there is currently a discussion on the VRPN email list about whether the position and orientation information are returned consistently when using this interface.
 * [Personal Space Technologies](http://www.ps-tech.com/) optical tracking system.
 * [PhaseSpace](http://www.phasespace.com/)tracking system.
