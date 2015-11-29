@@ -1,6 +1,6 @@
 # Summary
 
-Configuring and compiling VRPN using the architecture-specific build scripts is described below under Compiling. You can also use CMake.
+Configuring and compiling VRPN using the architecture-specific build scripts is described below under Compiling. You can also use CMake.  In either case, **be sure to have use a recursive clone** or else run the command *git submodule update --init* in the vrpn source directory before trying to build VRPN.
 
 The quick summary to get a server running is:
 
