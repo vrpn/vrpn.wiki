@@ -3,6 +3,7 @@
 ## Quick links: Get it, get involved
 - Version control: <https://github.com/vrpn/vrpn>
 - Source downloads with submodules updated: <https://github.com/vrpn/vrpn/releases>
+- Supported devices: <https://github.com/vrpn/vrpn/wiki/Available-hardware-devices>
 - Mailing list signup and archives: <http://lists.vrpn.org/listinfo.cgi/vrpn-discuss-vrpn.org>
 - Doxygen docs: <http://dev.vrpn.org/docs/>
 - New code boilerplate generator: <http://dev.vrpn.org/boilerplate/>
