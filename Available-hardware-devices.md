@@ -17,7 +17,7 @@ There are drivers for at least the following devices (let us know when you find 
 * [Microsoft Kinect](http://www.xbox.com/en-US/kinect) (two different VRPN servers available from https://github.com/vancegroup/KVR and http://people.ict.usc.edu/~suma/faast).
 * [MotionNode](http://www.motionnode.com/) inertial tracking device.
 * [NDI Polaris](http://www.ndigital.com/medical/polarisfamily.php) optical tracking system.
-* [Novint](http://home.novint.com/) force-feedback device.
+* [Novint](http://www.novint.com/) force-feedback device.
 * [OptiTrack Motive](http://www.naturalpoint.com/optitrack/products/motive/body/indepth.html) (was NaturalPoint OptiTrack Tracking Tools) (VRPN server is built into vendor server).
 * [Origin Systems](http://orin.com/3dtrack/dyst.htm) DynaSight tracker (with passive reflector). This driver also supports the older tracker in the SeeReal D4D stereo Display.
 * [OSVR Hacker Developer Kit](http://osvr.github.io/whitepapers/vrpn_in_osvr/)
