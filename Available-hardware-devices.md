@@ -26,6 +26,7 @@ There are drivers for at least the following devices (let us know when you find 
 * [PhaseSpace](http://www.phasespace.com/)tracking system.
 * PNI [SpacePoint](http://www.pnicorp.com/products/spacepoint-gaming).
 * [Polhemus](http://www.polhemus.com) Fastrak tracker and 3Space trackers on several architectures, Liberty and LibertyHS tracker under at least Linux. The Patriot tracker is supported using the Liberty driver. G4 Powertrack.
+* [Qualisys](http://www.qualisys.com) VRPN server is built in the [Qualisys Track Manager](http://www.qualisys.com/software/qualisys-track-manager) software.
 * [Razer Hydra](http://store.razerzone.com/store/razerusa/en_US/DisplayHomePage) game controller.
 * [Sensable Technologies](http://www.sensable.com/) PHANToM force-feedback device.
 * Sensics dSight tracker.
