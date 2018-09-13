@@ -22,7 +22,7 @@ Sometimes, VRPN is designed into the standard device drivers by the vendor. In t
 
 Note that low latency requires calling mainloop() on the vrpn_Tracker_Remote objects right before setting the display transformations during rendering.
 
-#How do I make VRPN listen only for local connections?
+# How do I make VRPN listen only for local connections?
 
 Add the command-line argument "-NIC 127.0.0.1" to the vrpn_server program. You can also us this to listen on a different specific network connection if there are multiple ones on the server. If you want to have both remote and server devices on a connection that nothing else can connect to, you can use the "loopback:" name, as in "Tracker0@loopback:".
 
