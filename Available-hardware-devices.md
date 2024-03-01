@@ -18,7 +18,7 @@ There are drivers for at least the following devices (let us know when you find 
 * [MotionNode](http://www.motionnode.com/) inertial tracking device.
 * [NDI Polaris](http://www.ndigital.com/medical/polarisfamily.php) optical tracking system.
 * [Novint](http://www.novint.com/) force-feedback device.
-* [OptiTrack Motive](http://www.naturalpoint.com/optitrack/products/motive/body/indepth.html) (was NaturalPoint OptiTrack Tracking Tools) (VRPN server is built into vendor server).
+* [OptiTrack Motive](https://optitrack.com/software/motive/) (was NaturalPoint OptiTrack Tracking Tools) (VRPN server is built into vendor server).
 * [Origin Systems](http://orin.com/3dtrack/dyst.htm) DynaSight tracker (with passive reflector). This driver also supports the older tracker in the SeeReal D4D stereo Display.
 * [OSVR Hacker Developer Kit](http://osvr.github.io/whitepapers/vrpn_in_osvr/)
 * Other InterSense trackers (using InterSense native library, even USB-based ones); there is currently a discussion on the VRPN email list about whether the position and orientation information are returned consistently when using this interface.
